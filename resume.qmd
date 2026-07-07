@@ -1,0 +1,78 @@
+---
+title: "Professional Resume"
+subtitle: "Mikaela Gallardo - Marketing Management"
+page-layout: article
+---
+# Resume
+
+## Contact Information
+* **Phone:** (626) 224-4401
+* **Email:** m.ciara.gallardo@gmail.com
+* **Location:** West Covina, CA 91791
+* **Profiles:** [LinkedIn Profile](https://www.linkedin.com/in/mikaelagaallardo/) | [GitHub Portfolio](https://github.com/Mikaelaagallardo)
+
+---
+
+## Education
+
+### **Cal Poly Pomona University** | Pomona, CA
+
+*Bachelor of Science in Business Administration, Major in Marketing Management*
+
+* **Timeline:** August 2024 - Present
+
+
+### **Mt. San Antonio College** | Walnut, CA
+
+*Associate in Science for Transfer (AS-T), Business Administration*
+
+* **Timeline:** August 2022 - June 2024
+
+---
+
+## Technical Certification & Skills
+
+* **Core Credentials:** Google Analytics 4 (GA4) Platform Certification *(Passing Score: 96%)*
+
+* **Data & Optimization Tools:** RStudio Data Environment, Quarto Markdown Reporting, GitHub Version Control
+
+* **Professional Competencies:** Target Audience Exploration, Funnel Analytics Frameworks, Content Strategy, Performance Dashboard Configuration
+
+* **Core Strengths:** Cross-Functional Team Collaboration, Customer Success Systems, High-Volume Cash Control Systems (POS)
+
+---
+
+## Professional Experience
+
+### **Regal Entertainment Inc.** | West Covina, CA
+
+*Server & Floor Operations Staff* | *May 2023 - Present*
+
+* Deliver premium guest service to more than 100 patrons daily in a fast-paced environment, maintaining strong brand compliance standards.
+
+* Execute 99% accuracy for point-of-sale (POS) terminal transactions across high-volume shifts while securely tracking inventory audit counts.
+
+* Mitigate operational delays and streamline venue workflows by resolving guest scheduling and service conflicts efficiently.
+
+
+### **Bowlero Corporation** | West Covina, CA
+
+*Guest Experience & Desk Attendant* | *February 2023 - April 2023*
+
+* Served up to 200 patrons per shift while managing check-ins and providing executional guest service.
+
+* Coordinated lane distribution schedules, technical equipment tracking, and facility system check-ins to minimize user wait times.
+
+---
+
+## Leadership, Athletics & Activities
+
+**Bishop Amat High School Varsity Basketball** | La Puente, CA
+
+*Team Competitor & Core Leader* | *June 2018 - May 2022*
+
+* **Achievement:** CIF Southern Section Division 2A Championship Team Component (2020)
+
+* Developed strong teamwork, peer collaboration, and goal-oriented execution through intensive training programs.
+
+---

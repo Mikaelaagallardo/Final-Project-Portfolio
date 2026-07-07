@@ -1,0 +1,48 @@
+---
+title: "Marketing Analytics Dashboard"
+subtitle: "Interactive performance tracking for digital entertainment campaigns."
+format:
+  dashboard:
+    orientation: rows
+    page-layout: full
+---
+
+## Social Media Campaign Performance Simulator
+
+In entertainment marketing, creative coordinators and social media managers must balance ad budgets against audience engagement. Below shows the model key performance indicators (KPIs) based on impressions, click-through rates (CTR), and conversion trends.
+
+---
+
+## Row {height="25%"}
+
+### Total Budget Cost
+::: {.value-box}
+Large summary metric showing total ad spend.
+**$5,625.00**
+:::
+
+### Total Clicks
+::: {.value-box}
+Total user interactions driven by the campaign.
+**12,500**
+:::
+
+### Calculated CPM
+::: {.value-box}
+Cost per thousand impressions benchmark.
+**$11.25**
+:::
+
+## Row {height="75%"}
+
+### Campaign Performance Overview
+
+In entertainment marketing, creative coordinators and social media managers must balance ad budgets against audience engagement. To optimize the premium positioning strategy for Netflix, the metrics above model key performance indicators (KPIs) based on baseline entertainment campaign expectations. This serves as the quantitative performance framework for strategic media rollouts like my Netflix promotional campaign.
+
+| Metric | Target Goal | Current Status | Performance |
+|---|---|---|---|
+| **Impressions** | 1,000,000 | 500,000 | 50% of Target |
+| **Click-Through Rate (CTR)** | 3.0% | 2.5% | Near Benchmark |
+| **Total Clicks** | 15,000 | 12,500 | 83% of Goal |
+
+> **Strategic Note:** The current campaign structure is running at an 83% progress rate toward our primary click milestone. Adjusting audience targeting parameters in the next phase may help optimize the baseline cost per click (CPC).

@@ -1,0 +1,26 @@
+---
+title: "Google Analytics 4 (GA4) Certification & Audience Audit"
+description: "Demonstrating advanced proficiency in tracking user acquisition channels, and audience exploration reports."
+date: "2026-07-02"
+categories: [Audience Analytics, GA4, Technical Skills]
+image: GA4_certification.jpg
+---
+
+## Project Overview
+As data drives modern entertainment marketing, I earned my official **Google Analytics 4 Certification** to back up my creative campaign strategies with strong technical skills. I passed with a score of 96% which highlights my ability to turn website traffic data into actionable brand engagement.
+
+---
+
+## Technical Competencies Mastered
+
+### 1. Exploration Reports & User Journeys
+* Built **Funnel Explorations** to pinpoint exactly where users drop off between clicking a promo link and signing up.
+* Used **Path Explorations** to map how different target audiences navigate through content.
+
+### 2. Audience Segmentation
+* I created custom audience segments to separate casual and seasonal viewers from high-value, long-term loyal fans.
+
+### 3. Data Privacy & Measurement
+* I set up event tracking and conversions to measure engagement while fully respecting modern data privacy laws.
+
+>**Marketing Application:** With a 96% mastery of GA4, I can confidently track the exact ROI of a TikTok or Instagram campaign. Doing so exsures ad spend on entertainment promos such as film or music can directly translate into audience action.

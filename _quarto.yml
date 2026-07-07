@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+  
+website:
+  title: "Mikaela Gallardo"
+  navbar:
+    background: primary
+    search: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Marketing Projects
+      - href: dashboard.qmd
+        text: Dashboard
+      - href: presentation.qmd
+        text: Google Analytics
+      - href: resume.qmd
+        text: Resume
+
+format:
+  html:
+    css: styles.css
+    theme: flatly
+    toc: true

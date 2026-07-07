@@ -1,0 +1,26 @@
+---
+title: "Entertainment Campaign Performance Dashboard"
+description: "Designing a programmatic data modeling tool to simulate digital ad budgets, CTR variations, and conversion metrics."
+date: "2026-07-02"
+categories: [Marketing Analytics, Dashboards, Campaign Metrics]
+image: social_media.jpg
+---
+
+## Project Overview
+As an aspiring Creative Coordinator or Social Media Marketer, I developed an interactive **Campaign Performance Dashboard** (available on the main menu) to simulate live advertising scenarios for the entertainment industry.
+
+This project connects digital data with campaign budgeting, allowing real-time tracking of critical marketing metrics.
+
+---
+
+## Core Metrics Tracked & Simulated
+
+* **Targeted Impressions:** Tracking overall audience reach across TikTok, Instagram, and Snapchat.
+* **Click-Through Rate (CTR %):** Measuring creative effectiveness by tracking the percentage of users who click a promotional link.
+* **Cost Per Click (CPC):** Managing the financial cost of acquiring traffic compared to industry averages.
+* **Return on Investment (ROI):** Calculating total costs and conversions to evaluate the overall success of a campaign.
+
+---
+
+## Strategic Industry Alignment
+This tool creates a framework to test the financial success of digital media rollouts *before* launching them. For example, a media manager can use these benchmarks to project exactly how much ad spend is needed on short-form video platforms to hit conversion goals of 15,000 streams for a new song, a streaming platform acquisition campaign (such as Netflix), or a movie trailer release.

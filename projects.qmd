@@ -1,0 +1,15 @@
+---
+title: "Marketing Projects"
+subtitle: "Showcasing data-driven strategies and creative campaigns for the entertainment industry."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: grid
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+As I aspire to become an entertainment marketer, I connect audience data with creative storytelling. Below are case studies showing how I target the right viewers, analyze digital performance, and run successful campaigns.

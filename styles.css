@@ -1,0 +1,33 @@
+/* Custom styling for professional portfolio accent colors */
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #333333;
+}
+
+/* 1. Normal Website Navigation Bar Color */
+.navbar, .navbar-default {
+  background-color: #1a252f !important; /* Deep corporate slate gray */
+}
+
+/* 2. Quarto Dashboard Specific Header Color */
+#quarto-dashboard-header {
+  background-color: #1a252f !important;
+}
+
+/* Link Accent Colors */
+a {
+  color: #e74c3c; /* Sharp accent color for active links */
+}
+
+/* 4. Safeguard Markdown Lists (Restores your Bullets) */
+article ul, .page-columns ul, .qmd-content ul {
+  list-style-type: disc !important;
+  padding-left: 20px !important;
+  margin-top: 5px !important;
+  margin-bottom: 5px !important;
+}
+
+article li, .page-columns li {
+  margin-bottom: 4px !important;
+  display: list-item !important;
+}

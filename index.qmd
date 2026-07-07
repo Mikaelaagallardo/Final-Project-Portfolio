@@ -1,0 +1,51 @@
+---
+title: "Mikaela Gallardo"
+about:
+  template: jolla
+  image: profile.jpg
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mikaelagaallardo/ 
+    - icon: github
+      text: GitHub
+      href: https://github.com/Mikaelaagallardo
+---
+
+## About Me
+
+I currently attend Cal Poly Pomona as a Senior in Marketing Management who is on track to graduate next year with my Bachelor's Degree.
+
+My ultimate career goal is to break into the **Entertainment Industry** as a **Creative Coordinator** or **Social Media Marketer**, helping movie studios or music labels connect with audiences. I specialize in bridging the gap between data-driven analytics and highly engaging in creative visual storytelling.
+
+---
+
+### Career Objective & Focus
+I am passionate to become an aspiring entertainment marketer who focus on promoting films, music, and pop-culture media. I combine a strong foundation in marketing analytics as I am experienced in creating short-form video content to build public connection, hype, and engagement with certain target audiences.
+
+### Education
+**B.S. in Business Administration, Marketing Management**
+
+  * California State Polytechnic University, Pomona (Graduating: Spring 2027)
+  
+  * **Relevant Coursework:**
+  Google Analytics 4 certification, Promotional Strategies, Integrated Marketing Communications, Marketing Management
+
+### Skills & Tools
+**Content Creation & Social Media:**
+Tiktok, Instagram, Snapchat, CapCut, AlightMotion (Short-form video editing, audience engagement, trend analysis)
+
+* **Technical Analytics:**
+Google Analytics 4 (Certified - 96%), RStudio, Quarto, GitHub
+
+* **Business Productivity:** 
+Microsoft Excel, Word, PowerPoint, Google Docs
+
+* **Core Strengths:**
+Highly organized, detail-oriented, exceptional time management, and collaborative communication
+
+### Highlighted Achievements:
+* **Netflix Target Market Campaign:**
+Designed an integrated marketing and promotional strategy tailoring lifestyle positioning to consumers aged 45-54.
+
+* **Audience Building:** Independently create and edit digital media content, utilizing short-form video strategies to cultivate and grow digital communities around entertainment trends.
